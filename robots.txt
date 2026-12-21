@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zendybeatz.github.io/MilasOto/sitemap.xml
